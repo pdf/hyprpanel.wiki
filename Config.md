@@ -96,8 +96,8 @@
 | notifications | [Config.DBUS.Notifications](#hyprpanel-config-v1-Config-DBUS-Notifications) |  | notifications configuration. |
 | systray | [Config.DBUS.Systray](#hyprpanel-config-v1-Config-DBUS-Systray) |  | systray configuration. |
 | shortcuts | [Config.DBUS.Shortcuts](#hyprpanel-config-v1-Config-DBUS-Shortcuts) |  | shortcuts configuration. |
-| brightness | [Config.DBUS.Brightness](#hyprpanel-config-v1-Config-DBUS-Brightness) |  |  |
-| power | [Config.DBUS.Power](#hyprpanel-config-v1-Config-DBUS-Power) |  |  |
+| brightness | [Config.DBUS.Brightness](#hyprpanel-config-v1-Config-DBUS-Brightness) |  | brightness configuration. |
+| power | [Config.DBUS.Power](#hyprpanel-config-v1-Config-DBUS-Power) |  | power configuration. |
 
 
 
@@ -147,11 +147,11 @@
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
 | enabled | [bool](#bool) |  | enables power functionality. |
-| low_percent | [uint32](#uint32) |  |  |
-| critical_percent | [uint32](#uint32) |  |  |
-| low_command | [string](#string) |  |  |
-| critical_command | [string](#string) |  |  |
-| hud_notifications | [bool](#bool) |  |  |
+| low_percent | [uint32](#uint32) |  | percentage below which we should consider low power. |
+| critical_percent | [uint32](#uint32) |  | percentage below which we should consider critical power. |
+| low_command | [string](#string) |  | command to execute on low power. |
+| critical_command | [string](#string) |  | command to execute on critical power. |
+| hud_notifications | [bool](#bool) |  | display HUD notifications on power state change or low power. |
 
 
 
